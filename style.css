@@ -18,3 +18,7 @@ section{padding:40px 0 8px}h2{font-size:26px;margin:0 0 16px}
 .project-body .links{font-size:14px;margin:0}
 @media (max-width:720px){.project{grid-template-columns:1fr}}
 footer{padding:40px 20px;color:#6b7686;font-size:14px}a{color:#0f6b5b}
+.project{grid-template-columns:1fr;gap:16px;align-items:start}
+.project .thumb img{width:100%}
+.btn.alt.dark{color:#0f2a43;border-color:#0f2a43}
+html{scroll-behavior:smooth}
